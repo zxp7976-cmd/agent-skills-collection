@@ -1,0 +1,31 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+/tmp/
+
+# Local secrets — never commit these
+.env
+.env.*
+secrets.json
+*.key
+*.pem
+
+# Personal memory dumps (if cloned and used locally)
+memory/
+MEMORY.md
+USER.md
+HEARTBEAT.md
+IDENTITY.md
+
+# Local agent state
+.openclaw/
+.claude/
